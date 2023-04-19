@@ -8,3 +8,4 @@ Releases
 | [latex_dev_container_v0.1.4](data/latex_dev_container_v0.1.4.pdf) | 15-Mar-2023 15:03 | 15dfafce61332fcf57487d67f320651e3a0221b0 |
 | [latex_dev_container_v0.1.5](data/latex_dev_container_v0.1.5.pdf) | 16-Mar-2023 11:03 | 8a26ea8a41d4f6cd407f85c023a2b97adcb980aa |
 | [latex_dev_container_v0.1.6](data/latex_dev_container_v0.1.6.pdf) | 18-Apr-2023 18:04 | f8ce022894561b5e69e826de94097222904004e0 |
+| [latex_dev_container_v0.1.7](data/latex_dev_container_v0.1.7.pdf) | 18-Apr-2023 20:04 | 9d3962a2ada3eb4ed1cf604af39058a22f25bbc1 |
